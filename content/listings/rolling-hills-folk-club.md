@@ -5,16 +5,17 @@ name: Rolling Hills Folk Club
 event_types:
 - folk-club
 locations:
+- darnick
 - melrose
 county: Scottish Borders
-venue: George and Abbotsford Hotel
-address: High Street
-place: Melrose
-post_code: TD6 9PD
-lat: 55.59755
-lng: -2.72099
-when: Monthly, 1st & 3rd Friday
-www: rollinghillsfolkclub.org.uk
+venue: Darnick Village Hall
+address: Abbotsford Road
+place: Darnick
+post_code: TD6 9AH
+lat: 55.59985
+lng: -2.74416
+when: Monthly, 3rd Friday (closed July and August)
+www: www.facebook.com/RollingHillsFolkClub
 email: rolling.hills1@btinternet.com
 status: listed
 ---

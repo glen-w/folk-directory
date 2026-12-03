@@ -14450,19 +14450,19 @@
     {
       "id": 482,
       "title": "Rolling Hills Folk Club",
-      "venue": "George and Abbotsford Hotel",
-      "place": "Melrose",
+      "venue": "Darnick Village Hall",
+      "place": "Darnick",
       "description": "If you find yourself in this part of the Borders you know you will be in for a special welcome. Please come and join us either to listen or to participate.",
-      "address": "George and Abbotsford Hotel, High Street, Melrose, TD6 9PD, Scottish Borders, United Kingdom",
+      "address": "Darnick Village Hall, Abbotsford Road, Darnick, TD6 9AH, Scottish Borders, United Kingdom",
       "event_type": "folk-club",
       "permalink": "/listings/rolling-hills-folk-club/",
       "coordinates": {
-        "lat": 55.59755,
-        "lng": -2.72099
+        "lat": 55.59985,
+        "lng": -2.74416
       },
       "geocoded": true,
       "status": "listed",
-      "www": "rollinghillsfolkclub.org.uk"
+      "www": "www.facebook.com/RollingHillsFolkClub"
     },
     {
       "id": 115,
